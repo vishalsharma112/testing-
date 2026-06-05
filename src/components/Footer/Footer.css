@@ -1,0 +1,42 @@
+.footer{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 6%;
+}
+.footer_list{
+    display: grid;
+    list-style: none;
+    grid-template-columns: auto auto auto auto;
+    gap: 15px;
+    padding-bottom: 15px;
+}
+.footer_logo {
+    display: flex;
+    gap: 20px;
+   
+}
+.footer_logo .img{
+    padding-top: 20px;
+    padding-bottom: 15px;
+    cursor: pointer;
+    width: 30px;
+}
+.copy_right{
+    margin: 0 auto ;
+    text-align: center;  
+     display: flex;
+  align-items: center;
+  text-align: center;
+  color: #f0f0f0;  
+}
+.copy_right::after,.copy_right::before{
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #e3d5d5;
+}
+.copy_right::before{
+    margin-right:12px ;
+}
+.copy_right::after{
+    margin-right: 12px;
+}

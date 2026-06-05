@@ -1,0 +1,9 @@
+.Morecards{
+    position: relative;
+    display: flex;
+    top: 100%;
+}
+.More_card{
+    position: relative;
+    top: 100%;
+}
